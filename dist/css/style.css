@@ -1,0 +1,9 @@
+/* ============================================================ */
+/* CSS for zfioriplugin - Fiori Freestyle Application           */
+/* Powered by Axet Plugin                                       */
+/* ============================================================ */
+
+.sapUiAutoMarginBeginEnd {
+  margin-inline-start: auto;
+  margin-inline-end: auto;
+}

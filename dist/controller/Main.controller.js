@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/core/mvc/Controller","sap/m/MessageToast"],function(e,t){"use strict";return e.extend("zfioriplugin.controller.Main",{onInit:function(){},onGetStarted:function(){var e=this.getView().getModel("i18n").getResourceBundle();var n=e.getText("getStartedMessage");t.show(n)}})});
+//# sourceMappingURL=Main.controller.js.map

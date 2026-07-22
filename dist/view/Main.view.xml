@@ -1,0 +1,67 @@
+<mvc:View
+  controllerName="zfioriplugin.controller.Main"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:l="sap.ui.layout"
+  xmlns:f="sap.f"
+  xmlns:fch="sap.f.cards"
+  displayBlock="true">
+  <Page
+    id="mainPage"
+    title="{i18n>appTitle}"
+    showHeader="true">
+    <content>
+      <l:VerticalLayout
+        id="mainLayout"
+        width="100%"
+        class="sapUiMediumMarginTop">
+        <l:content>
+          <f:Card
+            id="welcomeCard"
+            width="600px"
+            class="sapUiAutoMarginBeginEnd">
+            <f:header>
+              <fch:Header
+                id="welcomeCardHeader"
+                title="{i18n>welcomeCardTitle}"
+                subtitle="{i18n>welcomeCardSubtitle}"
+                iconSrc="sap-icon://developer-settings"
+                iconAlt="Fiori Development" />
+            </f:header>
+            <f:content>
+              <VBox
+                id="welcomeVBox"
+                alignItems="Center"
+                justifyContent="Center"
+                class="sapUiLargeMargin">
+                <items>
+                  <Title
+                    id="welcomeTitle"
+                    text="{i18n>welcomeMessage}"
+                    level="H1"
+                    titleStyle="H2"
+                    wrapping="true"
+                    textAlign="Center"
+                    class="sapUiSmallMarginBottom" />
+                  <Text
+                    id="welcomeSubText"
+                    text="{i18n>welcomeSubText}"
+                    textAlign="Center"
+                    wrapping="true"
+                    class="sapUiSmallMarginBottom" />
+                  <Button
+                    id="getStartedBtn"
+                    text="{i18n>getStartedBtn}"
+                    type="Emphasized"
+                    icon="sap-icon://begin"
+                    press=".onGetStarted"
+                    class="sapUiSmallMarginTop" />
+                </items>
+              </VBox>
+            </f:content>
+          </f:Card>
+        </l:content>
+      </l:VerticalLayout>
+    </content>
+  </Page>
+</mvc:View>
